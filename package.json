@@ -38,7 +38,7 @@
     "tailwindcss": "^4",
     "@tailwindcss/postcss": "^4",
     "@tailwindcss/typography": "^0.5",
-    "vitest": "^2",
+    "vitest": "^4",
     "jsdom": "^26",
     "@testing-library/react": "^16",
     "@testing-library/jest-dom": "^6",
